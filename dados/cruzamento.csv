@@ -1,0 +1,19 @@
+setor,faixa_horaria,valor_vendido,transacoes_recusadas,relatos_problema,relatos_estoque,media_estrelas,venda_faixa_anterior,variacao
+Bar Central,16h - 18h,"R$ 5.665,44",10,0,0,,,
+Bar Central,18h - 20h,"R$ 9.354,76",9,4,0,"2,5","R$ 5.665,44","65,1%"
+Bar Central,20h - 22h,"R$ 17.282,04",37,3,1,"1,7","R$ 9.354,76","84,7%"
+Bar Central,22h - 00h,"R$ 11.424,12",15,5,3,"2,0","R$ 17.282,04","-33,9%"
+Bar Lagoa,16h - 18h,"R$ 3.823,90",15,0,0,,,
+Bar Lagoa,18h - 20h,"R$ 7.702,49",2,2,0,"2,5","R$ 3.823,90","101,4%"
+Bar Lagoa,20h - 22h,"R$ 14.775,85",30,4,1,"1,5","R$ 7.702,49","91,8%"
+Bar Lagoa,22h - 00h,"R$ 12.746,16",18,1,0,"2,0","R$ 14.775,85","-13,7%"
+Bar Palco Principal,16h - 18h,"R$ 5.629,40",6,0,0,,,
+Bar Palco Principal,18h - 20h,"R$ 10.026,71",9,1,0,"3,0","R$ 5.629,40","78,1%"
+Bar Palco Principal,20h - 22h,"R$ 16.727,56",51,5,1,"1,6","R$ 10.026,71","66,8%"
+Bar Palco Principal,22h - 00h,"R$ 13.379,39",43,3,1,"1,3","R$ 16.727,56","-20,0%"
+Praça de Alimentação,16h - 18h,"R$ 14.349,04",15,0,0,"5,0",,
+Praça de Alimentação,18h - 20h,"R$ 33.803,26",9,0,0,,"R$ 14.349,04","135,6%"
+Praça de Alimentação,20h - 22h,"R$ 27.538,66",58,10,4,"1,6","R$ 33.803,26","-18,5%"
+Praça de Alimentação,22h - 00h,"R$ 21.764,69",12,1,1,"2,0","R$ 27.538,66","-21,0%"
+,,,,,,,,
+Cole as fórmulas do tutorial na linha 2 e arraste até a linha 17. Não mude a ordem das linhas.,,,,,,,,
