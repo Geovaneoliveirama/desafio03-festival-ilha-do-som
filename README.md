@@ -91,6 +91,6 @@ imagens/                 mapas de calor e gráficos
 relatorio/               relatório executivo em PDF
 ```
 
-Relatório executivo completo: [relatorio/DESAFIO03_O_Misterio_do_Festival_Ilha_do_Som.pdf](Relatorio/DESAFIO03_O_Misterio_do_Festival_Ilha_do_Som.pdf)
+Relatório executivo completo: [relatorio](Relatorio/DESAFIO03_O_Mistério_do_Festival_Ilha_do_Som.pdf)
 
 Para rodar a análise sem instalar nada: [abrir no Google Colab](https://colab.research.google.com/github/Geovaneoliveirama/desafio03-festival-ilha-do-som/blob/main/analise/analise.ipynb).
